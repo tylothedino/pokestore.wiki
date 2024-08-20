@@ -11,6 +11,9 @@
 ## 4. Review
 * Logged in users who have purchased the said product can create, view, edit, and delete their reviews
 * Users can view reviews
+## 5. List
+* Logged in users can create, view, edit, and delete their lists
+
 
 # Bonus Features
 ## 5. Search
