@@ -1,1 +1,1 @@
-Welcome to the sidequestin wiki!
+Welcome to the Pokestore wiki!
