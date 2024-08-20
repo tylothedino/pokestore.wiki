@@ -106,7 +106,7 @@
     * On the `/list/:id` page I can click a "Manage list" button that will open a modal that gives options to change info of a list or delete it
         * In case we want to change information or completely remove it
 
-### 4. Reviews
+## 4. Reviews
 
 ### Viewing reviews
 * As a logged in or logged out user, I want to be able to view reviews of a product
@@ -122,7 +122,7 @@
         * In case I made a mistake in my review or want to remove it
 
 
-### 5. Orders
+## 5. Orders
 
 ### Viewing orders
 * As a logged in user, I want to be able to view all or a specific order
